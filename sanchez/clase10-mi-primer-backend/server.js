@@ -7,3 +7,4 @@ app.get('/mensaje' , (req, res) => {
     console.log(`Servidor ejecutándose en http://localhost:${port}`)});
 app.get('/nombre' , (req, res) => {
     res.json({mensaje: 'Alan Ricardo Sanchez Cantos , Desarrollo Basado en Plataformas'})});
+    
