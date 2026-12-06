@@ -1,29 +1,38 @@
-# Tarea de Git y Github 
+# dbp-si-2026-Sanchez-Ruiz
 
-## Juan Sebastián Ruiz Giler
+Repositorio grupal de la asignatura **Desarrollo Basado en Plataformas**, paralelo B, de la carrera de Sistemas de Información (Facultad de Ciencias Informáticas).
 
-- Usuario de GitHub: TU_USUARIO
-- Carrera: Sistemas de Información, Facultad de Ciencias Informáticas
-- Asignatura: Desarrollo Basado en Plataformas, paralelo TU_PARALELO
+## Integrantes
 
-Mis proyectos están en la carpeta `ruiz`.
+| Integrante | Usuario de GitHub | Carpeta |
+| --- | --- | --- |
+| Alan Ricardo Sánchez Cantos | [asanchez6497-creator](https://github.com/asanchez6497-creator) | `sanchez/` |
+| Juan Sebastián Ruiz Giler | [JuanSebs0](https://github.com/JuanSebs0) | `ruiz/` |
 
-### clase10-mi-primer-backend
+## Proyectos
 
-Primer servidor con Node.js y Express. Tiene una ruta con un mensaje de bienvenida y una segunda ruta con mi nombre.
+Cada integrante subió sus prácticas de las clases 10 y 11 en la carpeta con su apellido.
 
-Para ejecutarlo:
+- **clase10-mi-primer-backend**: primer servidor con Node.js y Express. Tiene una ruta con un mensaje y una segunda ruta con el nombre de cada integrante.
+- **clase11-api-productos**: API REST de productos con Express. Permite crear, listar, editar y eliminar productos, y trae una página sencilla en la carpeta `public` para probarla.
+
+## Cómo ejecutar los proyectos
+
+Hace falta tener Node.js instalado. Después de clonar el repositorio:
+
+    git clone https://github.com/asanchez6497-creator/dbp-si-2026-Sanchez-Ruiz-.git
+    cd dbp-si-2026-Sanchez-Ruiz-
+
+Luego entra a la carpeta del proyecto que quieras probar, instala las dependencias y arráncalo. Por ejemplo, para la clase 10 de Juan:
 
     cd ruiz/clase10-mi-primer-backend
     npm install
     node server.js
 
-### clase11-api-productos
+Con los otros proyectos es igual, solo cambia la ruta:
 
-API REST de productos con Express. Permite crear, listar, editar y eliminar productos (CRUD) y tiene una página sencilla en la carpeta `public` para probarla.
+- `ruiz/clase11-api-productos`
+- `sanchez/clase10-mi-primer-backend`
+- `sanchez/clase11-api-productos`
 
-Para ejecutarlo:
-
-    cd ruiz/clase11-api-productos
-    npm install
-    node server.js
+La carpeta `node_modules` no está en el repositorio; se genera al ejecutar `npm install`.
